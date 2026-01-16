@@ -1,0 +1,61 @@
+# אופקים און ליין — Generative Engine Optimization Map
+
+> A תקשורת ומדיה מקומית business.
+
+---
+
+## Pages
+
+### דף הבית
+https://-cb133f7e.zappy5.app
+פורטל חדשות אופקים - העיר אופקים בזמן אמת. חדשות, עדכונים ומידע מקומי עבור תושבי אופקים. הפורטל המקומי המוביל בעיר.
+
+### חדשות
+https://-cb133f7e.zappy5.app/news
+חדשות אופקים העדכניות ביותר - פורטל חדשות אופקים מביא לכם את כל החדשות החשובות מהעיר. עדכונים יומיים, אירועים ומידע רלוונטי לתושבי העיר אופקים.
+
+### אירועים
+https://-cb133f7e.zappy5.app/events
+אירועים באופקים - פורטל חדשות אופקים מביא לכם לוח אירועים מלא של העיר. אירועי תרבות, קהילה, ספורט ובידור לכל המשפחה בעיר אופקים.
+
+### אודות
+https://-cb133f7e.zappy5.app/about
+אודות אופקים און ליין - פורטל חדשות אופקים המקומי. למדו על המשימה שלנו להביא לתושבי העיר אופקים חדשות עדכניות, מהימנות ורלוונטיות.
+
+### צור קשר
+https://-cb133f7e.zappy5.app/contact
+צור קשר עם אופקים און ליין - פורטל חדשות אופקים. יש לכם חדשה? רוצים לפרסם אירוע? צרו איתנו קשר ונשמח לעזור לכם.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-cb133f7e.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-cb133f7e.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-cb133f7e.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About אופקים און ליין
+אופקים און ליין is a business in the תקשורת ומדיה מקומית industry.
+
+## Target Audience
+תושבי העיר אופקים
+
+## Industry
+תקשורת ומדיה מקומית
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-cb133f7e.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-cb133f7e.zappy5.app/robots.txt
